@@ -119,8 +119,8 @@ T_vector llegir_fitxer()
     T_vector datos;
     T_Datos base1;
     T_Datos2 base2;
-    ifstream Fin("fitxers/bases .txt/base1.txt");
-    ifstream Fin2("fitxers/bases .txt/base2.txt");
+    ifstream Fin("fitxers/bases/base1.txt");
+    ifstream Fin2("fitxers/bases/base2.txt");
     if (!Fin || !Fin2)
         cout << "Error al abrir los archivos base2.txt o base1.txt" << endl;
 

@@ -57,7 +57,7 @@ void palabraClaveFuncion(const vector<pelicula> &peliculas, const vector<string>
 
 int main()
 {
-    ifstream fin("fitxers/bases .txt/base1.txt");
+    ifstream fin("fitxers/bases/base1.txt");
     string genero, palabraClave, palabraClaveU, resp;
     vector<pelicula> peliculas;
     vector<palabrasClave> palabrasClaveRes, palabrasClaveExact;

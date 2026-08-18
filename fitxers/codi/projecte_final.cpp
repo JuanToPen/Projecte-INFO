@@ -93,7 +93,7 @@ void buscador(int &entrada_int, int &salida, string &entrada, T_vector &vectores
 
 int main()
 {
-    T_vector vectores = llegir_fitxer("fitxers/bases .txt/base1.txt", "fitxers/bases .txt/base2.txt", "fitxers/bases .txt/base3.txt");
+    T_vector vectores = llegir_fitxer("fitxers/bases/base1.txt", "fitxers/bases/base2.txt", "fitxers/bases/base3.txt");
     menu_principal(vectores);
     return 0;
 }

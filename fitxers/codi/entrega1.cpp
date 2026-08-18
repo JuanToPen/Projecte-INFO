@@ -31,7 +31,7 @@ int main()
 
 void menu()
 {
-    vector<T_Datos> datos = llegir_fitxer("fitxers/bases .txt/base2.txt");
+    vector<T_Datos> datos = llegir_fitxer("fitxers/bases/base2.txt");
     int opcion, op2, op3, op4, n_min, n_max;
 
     cout << "Bienvenido al menu! Que deseas hacer?" << endl;
